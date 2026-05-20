@@ -1,0 +1,30 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Credentials
+*.json
+*.pem
+credentials/
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Airflow
+logs/
+airflow.cfg
+airflow-webserver.pid
+airflow.db
+
+# dbt
+target/
+dbt_packages/
+logs/

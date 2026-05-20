@@ -1,0 +1,10 @@
+dbt_telemetry:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: the-autonomous-foreman
+      dataset: silver
+      threads: 1
+      keyfile: /opt/airflow/dags/dbt_telemetry/airflow-gcp-key.json
